@@ -1,0 +1,612 @@
+canonical_identifier: bkk:krp/KR3eq036/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3eq036/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 醫門棒喝
+  identifiers:
+    krp: KR3eq036
+  tags:
+    kr-categories: KR3eq
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eq036.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3eq036_000-jc.yaml, hash: 'sha256:7a4a89c4148813c7bed05304fdcdff54000f62b213e7c985d1272ba2b077005b'}
+  - {seq: 1, filename: KR3eq036_001-jc.yaml, hash: 'sha256:5595cb2fa537c6b5020069ae5057475120c0d6590a03818b3982b0ce1944238e'}
+  - {seq: 2, filename: KR3eq036_002-jc.yaml, hash: 'sha256:8fbda8d6f446da2e7b840f3e9ab27dee47d99c253922dfcf5bfdcfd1167611ba'}
+  - {seq: 3, filename: KR3eq036_003-jc.yaml, hash: 'sha256:2496eba7494c9d17faffffd172bdbaa0ed721e61a6d4c4f3c6362d96e48caacc'}
+  - {seq: 4, filename: KR3eq036_004-jc.yaml, hash: 'sha256:13fc5faa3c542225cf5ab4bdcdf2a7baed7c505396c1c44a09fe38c8321677aa'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eq036_000-jc.markers.yaml, hash: 'sha256:aa45a742b1411e3c0c3dff4b0367ee848c74c074ae259eb9e93351719b67f557'}
+  - {seq: 1, role: markers, filename: assets/KR3eq036_001-jc.markers.yaml, hash: 'sha256:cd63bf40a9c0599db029a6de0423c4172bf8cca346323b0457f804cb97572d13'}
+  - {seq: 2, role: markers, filename: assets/KR3eq036_002-jc.markers.yaml, hash: 'sha256:26fe75813a7e80df4974d483e1108e08873730269b3e1beb149e5e5b4077ad46'}
+  - {seq: 3, role: markers, filename: assets/KR3eq036_003-jc.markers.yaml, hash: 'sha256:e4007b89a14e770d832dc38dcc731bc91f9c2341980c821159a16f7b2d594008'}
+  - {seq: 4, role: markers, filename: assets/KR3eq036_004-jc.markers.yaml, hash: 'sha256:1af9670f4c4c4652131055c6365c9cf61bc78827742964b21b8444ef14c2822a'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eq036_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 284
+  label: 紀序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq036_jc_000-d3.h1s1
+    span:
+    - front
+    - 284
+    - 1150
+  label: 田序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq036_jc_000-d4.h1s1
+    span:
+    - front
+    - 1150
+    - 2051
+  label: 田序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq036_jc_000-d5.h1s1
+    span:
+    - front
+    - 2051
+    - 2355
+  label: 韓序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq036_jc_000-d6.h1s1
+    span:
+    - front
+    - 2355
+    - 2916
+  label: 史序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq036_jc_000-d7.h1s1
+    span:
+    - front
+    - 2916
+    - 3802
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eq036_jc_000-d8.h1s1
+    span:
+    - body
+    - 0
+    - 493
+  label: 自題
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9.h1s1
+    span:
+    - body
+    - 0
+    - 20338
+  label: 卷之一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9d2
+    span:
+    - body
+    - 3
+    - 7865
+  label: 六氣陰陽論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9.d2d16
+    span:
+    - body
+    - 2707
+    - 7865
+  label: 附答問
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9d3
+    span:
+    - body
+    - 7865
+    - 12606
+  label: 太極五行發揮
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9d4
+    span:
+    - body
+    - 12606
+    - 14383
+  label: 人身陰陽體用論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9d5
+    span:
+    - body
+    - 14383
+    - 20338
+  label: 傷寒傳經論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9.d5d34
+    span:
+    - body
+    - 18469
+    - 19189
+  label: 附論伏暑
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3eq036_jc_001-d9.d5d35
+    span:
+    - body
+    - 19189
+    - 20338
+  label: 附治案
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.h1s1
+    span:
+    - body
+    - 0
+    - 23260
+  label: 卷之二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d2
+    span:
+    - body
+    - 3
+    - 1870
+  label: 辨貫珠集溫病傷寒攙混之誤
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d3
+    span:
+    - body
+    - 1870
+    - 4044
+  label: 麻桂青龍湯解
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d4
+    span:
+    - body
+    - 4044
+    - 6604
+  label: 方制要妙論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d5
+    span:
+    - body
+    - 6604
+    - 12532
+  label: 溫暑提綱
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d5d22
+    span:
+    - body
+    - 9023
+    - 11538
+  label: 證治大法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d5.d22d2
+    span:
+    - body
+    - 9027
+    - 9528
+  label: 春溫
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d5.d22d3
+    span:
+    - body
+    - 9528
+    - 9801
+  label: 風溫
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d5.d22d4
+    span:
+    - body
+    - 9801
+    - 10229
+  label: 暑溫
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d5.d22d5
+    span:
+    - body
+    - 10229
+    - 10763
+  label: 濕溫
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d5.d22d6
+    span:
+    - body
+    - 10763
+    - 11538
+  label: 瘟疫
+  type: section
+  level: 4
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d5d23
+    span:
+    - body
+    - 11538
+    - 12532
+  label: 附答問
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d6
+    span:
+    - body
+    - 12532
+    - 14753
+  label: 評溫病條辨
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d6d14
+    span:
+    - body
+    - 14339
+    - 14753
+  label: 附答問
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d7
+    span:
+    - body
+    - 14753
+    - 16052
+  label: 評王於聖慈航集
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d8
+    span:
+    - body
+    - 16052
+    - 17462
+  label: 千金方房術論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10d9
+    span:
+    - body
+    - 17462
+    - 23260
+  label: 虛損論
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d9d22
+    span:
+    - body
+    - 20157
+    - 21310
+  label: 附真寒假熱治案
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3eq036_jc_002-d10.d9d23
+    span:
+    - body
+    - 21310
+    - 23260
+  label: 附溫暑治案
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq036_jc_003-d11.h1s1
+    span:
+    - body
+    - 0
+    - 23496
+  label: 卷之三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eq036_jc_003-d11d2
+    span:
+    - body
+    - 3
+    - 2269
+  label: 素問辨疑
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq036_jc_003-d11d3
+    span:
+    - body
+    - 2269
+    - 15706
+  label: 論景岳書
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq036_jc_003-d11.d3d162
+    span:
+    - body
+    - 12754
+    - 15706
+  label: 附辨日月體象
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3eq036_jc_003-d11d4
+    span:
+    - body
+    - 15706
+    - 22225
+  label: 論易理
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eq036_jc_003-d11d5
+    span:
+    - body
+    - 22225
+    - 23496
+  label: 平心論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12.h1s1
+    span:
+    - body
+    - 0
+    - 24201
+  label: 卷之四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d2
+    span:
+    - body
+    - 3
+    - 1213
+  label: 痧脹論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d3
+    span:
+    - body
+    - 1213
+    - 5882
+  label: 蔞仁辨兼論痢疾證治
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12.d3d28
+    span:
+    - body
+    - 3118
+    - 4256
+  label: 附誤用蔞仁治案
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12.d3d29
+    span:
+    - body
+    - 4256
+    - 5882
+  label: 附寒熱各病治案
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d4
+    span:
+    - body
+    - 5882
+    - 7600
+  label: 原痘論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d5
+    span:
+    - body
+    - 7600
+    - 11437
+  label: 治痘論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12.d5d16
+    span:
+    - body
+    - 9780
+    - 11437
+  label: 附治案
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d6
+    span:
+    - body
+    - 11437
+    - 13229
+  label: 疹瘄辨
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d7
+    span:
+    - body
+    - 13229
+    - 14334
+  label: 治疹論
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12.d7d8
+    span:
+    - body
+    - 13981
+    - 14334
+  label: 附治案
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d8
+    span:
+    - body
+    - 14334
+    - 19863
+  label: 評痘科正宗
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d9
+    span:
+    - body
+    - 19863
+    - 20577
+  label: 望聞問切
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d10
+    span:
+    - body
+    - 20577
+    - 21152
+  label: 醫病須知
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d11
+    span:
+    - body
+    - 21152
+    - 21848
+  label: 醫稱小道
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d12
+    span:
+    - body
+    - 21848
+    - 23504
+  label: 性說
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d13
+    span:
+    - body
+    - 23504
+    - 23841
+  label: 跋
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3eq036_jc_004-d12d14
+    span:
+    - body
+    - 23841
+    - 24201
+  label: 虛谷小影自贊
+  type: section
+  level: 2
+hash: sha256:7d2fbf8a6c653682697f8aef63587e96104e2e23c8aa0539de2996089d2fce3a
