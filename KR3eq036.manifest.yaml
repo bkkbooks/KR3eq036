@@ -17,13 +17,13 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3eq036_000.yaml, hash: 'sha256:ba07c20b2c7e4f23ef40c4c46a0c93bbd48d9fed4b93ac84d345610e406e6d3d'}
+  - {seq: 0, filename: KR3eq036_000.yaml, hash: 'sha256:0169f57d2531c630e17faa80b909d000788a92d907bececb4da1d9b9d5cba577'}
   - {seq: 1, filename: KR3eq036_001.yaml, hash: 'sha256:a13693567d85ade598c284627e05e6f47afce4b11b836fd248e016ef13862474'}
   - {seq: 2, filename: KR3eq036_002.yaml, hash: 'sha256:ff7f32e1fb5144fff018d65f98c0bece1e833f3e5bff1d07263b7fba199d7f5b'}
   - {seq: 3, filename: KR3eq036_003.yaml, hash: 'sha256:74fcc2c65af96c490142d41c7658e06f08cd55debe858f5b26f8fb00faa6d6d4'}
   - {seq: 4, filename: KR3eq036_004.yaml, hash: 'sha256:f3cf33087ee362785a13dac042fbb97c8ca59d56f5fb040070ade733a6f18dae'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3eq036_000.markers.yaml, hash: 'sha256:97ce2af8494d21fc0a430ceba37429b4be93461ca2d3e0931e9d6035fc83b12f'}
+  - {seq: 0, role: markers, filename: assets/KR3eq036_000.markers.yaml, hash: 'sha256:c6b077d000cb75ddeb83891443ab999bd6d298ea1b66e9c0f7c521d1d095cb2e'}
   - {seq: 1, role: markers, filename: assets/KR3eq036_001.markers.yaml, hash: 'sha256:49b915e9ac04712035d8e48ceb41af8f25571d8457e01ea4857aa32f47858a49'}
   - {seq: 2, role: markers, filename: assets/KR3eq036_002.markers.yaml, hash: 'sha256:5de0f640c9213e6bb66d5c8923068c495b12dd8d72bce0c0d4fe1b500a706cc6'}
   - {seq: 3, role: markers, filename: assets/KR3eq036_003.markers.yaml, hash: 'sha256:ac6705ba03d47a17df531c184603dcee0b02cafcdcf002d7399a1e344da90d22'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eq036_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 284
   label: 紀序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eq036_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 284
     - 1150
   label: 田序
@@ -53,7 +53,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eq036_jc_000-d4.h1s1
     span:
-    - front
+    - body
     - 1150
     - 2051
   label: 田序
@@ -63,7 +63,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eq036_jc_000-d5.h1s1
     span:
-    - front
+    - body
     - 2051
     - 2355
   label: 韓序
@@ -73,7 +73,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eq036_jc_000-d6.h1s1
     span:
-    - front
+    - body
     - 2355
     - 2916
   label: 史序
@@ -83,7 +83,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3eq036_jc_000-d7.h1s1
     span:
-    - front
+    - body
     - 2916
     - 3802
   label: 自序
@@ -94,8 +94,8 @@ table_of_contents:
     marker_id: KR3eq036_jc_000-d8.h1s1
     span:
     - body
-    - 0
-    - 493
+    - 3802
+    - 4295
   label: 自題
   type: section
   level: 1
@@ -609,7 +609,7 @@ table_of_contents:
   label: 虛谷小影自贊
   type: section
   level: 2
-hash: sha256:f555454ef1e4113cbe6b9b8d19edbf2c46bc05d44dcd2a4b2d1d4d709ace2f05
+hash: sha256:1d8f610131da5f7fc097a597eeccd878d9e85a8c41059bf7fbb8f92056ef4f86
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
